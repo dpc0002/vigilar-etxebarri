@@ -1,0 +1,61 @@
+{
+  "fallos": {},
+  "paginas": {
+    "Ficha de Etxebarri": {
+      "campos": 0,
+      "enlaces_etxebarri": [
+        "https://viviendas.eus/eu/sustapenak/hurrengo-sustapenak/etxebarri-uribarri90/",
+        "https://viviendas.eus/promociones/proximas-promociones/etxebarri-uribarri90/"
+      ],
+      "estado_http": 200,
+      "estado_obra": [
+        "en construcción",
+        "en venta"
+      ],
+      "formularios": 0,
+      "iframes": 0,
+      "palabras": [],
+      "url_final": "https://viviendas.eus/promociones/proximas-promociones/etxebarri-uribarri90/"
+    },
+    "Listado de promociones a la venta": {
+      "campos": 0,
+      "enlaces_etxebarri": [],
+      "estado_http": 200,
+      "estado_obra": [
+        "en venta"
+      ],
+      "formularios": 0,
+      "iframes": 0,
+      "palabras": [],
+      "url_final": "https://viviendas.eus/promociones/promociones-a-la-venta/"
+    },
+    "Listado de próximas promociones": {
+      "campos": 0,
+      "enlaces_etxebarri": [
+        "https://viviendas.eus/promociones/proximas-promociones/etxebarri-uribarri90/"
+      ],
+      "estado_http": 200,
+      "estado_obra": [
+        "en construcción",
+        "en venta"
+      ],
+      "formularios": 0,
+      "iframes": 0,
+      "palabras": [],
+      "url_final": "https://viviendas.eus/promociones/proximas-promociones/"
+    },
+    "Portada": {
+      "campos": 0,
+      "enlaces_etxebarri": [],
+      "estado_http": 200,
+      "estado_obra": [
+        "en venta"
+      ],
+      "formularios": 0,
+      "iframes": 0,
+      "palabras": [],
+      "url_final": "https://viviendas.eus/"
+    }
+  },
+  "ultimo_latido": "2026-11-29T22:12:50.731743+00:00"
+}
