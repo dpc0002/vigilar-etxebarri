@@ -47,15 +47,13 @@
     "Portada": {
       "campos": 0,
       "enlaces_etxebarri": [],
-      "estado_http": 200,
-      "estado_obra": [
-        "en venta"
-      ],
+      "estado_http": 429,
+      "estado_obra": [],
       "formularios": 0,
       "iframes": 0,
       "palabras": [],
       "url_final": "https://viviendas.eus/"
     }
   },
-  "ultimo_latido": "2026-12-05T06:46:21.113134+00:00"
+  "ultimo_latido": "2026-12-08T21:15:23.300220+00:00"
 }
