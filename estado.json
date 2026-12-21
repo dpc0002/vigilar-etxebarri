@@ -1,5 +1,7 @@
 {
-  "fallos": {},
+  "fallos": {
+    "Ficha de Etxebarri": 1
+  },
   "paginas": {
     "Ficha de Etxebarri": {
       "campos": 0,
@@ -20,10 +22,8 @@
     "Listado de promociones a la venta": {
       "campos": 0,
       "enlaces_etxebarri": [],
-      "estado_http": 200,
-      "estado_obra": [
-        "en venta"
-      ],
+      "estado_http": 503,
+      "estado_obra": [],
       "formularios": 0,
       "iframes": 0,
       "palabras": [],
@@ -31,14 +31,9 @@
     },
     "Listado de próximas promociones": {
       "campos": 0,
-      "enlaces_etxebarri": [
-        "https://viviendas.eus/promociones/proximas-promociones/etxebarri-uribarri90/"
-      ],
-      "estado_http": 200,
-      "estado_obra": [
-        "en construcción",
-        "en venta"
-      ],
+      "enlaces_etxebarri": [],
+      "estado_http": 503,
+      "estado_obra": [],
       "formularios": 0,
       "iframes": 0,
       "palabras": [],
@@ -47,15 +42,13 @@
     "Portada": {
       "campos": 0,
       "enlaces_etxebarri": [],
-      "estado_http": 200,
-      "estado_obra": [
-        "en venta"
-      ],
+      "estado_http": 503,
+      "estado_obra": [],
       "formularios": 0,
       "iframes": 0,
       "palabras": [],
       "url_final": "https://viviendas.eus/"
     }
   },
-  "ultimo_latido": "2026-12-20T21:50:43.839371+00:00"
+  "ultimo_latido": "2026-12-21T19:50:47.998348+00:00"
 }
